@@ -1,370 +1,429 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hazera Ritu Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hazera Akter Ritu — Software Engineer</title>
+  <meta name="description" content="Portfolio of Hazera Akter Ritu: Software Engineering student at SUST, full-stack developer, ML researcher and competitive programmer.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="assets/img/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 </head>
-
 <body>
-    <header class="header">
-        <a href="#" class="logo">Portfolio</a>
-        <nav class="navbar">
-            <a href="#home"  class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
 
-    <section class="home" id="home">
-        <div class="home-content">
-            <h1>Assalamualaikum,<br>I'm Hazera Akter Ritu</h1>
-            <h3 class="typing-line">
-                <span id="typing"></span>
-                <span class="caret">|</span>
-            </h3>
-            <p>Currently pursuing a B.Sc. in Software Engineering at 
-                Shahjalal University of Science and Technology(SUST) in Sylhet, Bangladesh.
-            </p>
-            <!-- <a href="Hazera Akter Ritu - Resume.html" download class="btn">Download CV</a> -->
-            <a href="https://one-page-cv-theta.vercel.app/" target="_blank" download class="btn">Download CV</a>
+  <!-- Reusable icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm18 2l-10 7L2 6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="wrap">
+      <nav class="nav">
+        <a class="logo" href="#top">Hazera<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+            <svg class="ico-sun"><use href="#i-sun"/></svg>
+            <svg class="ico-moon"><use href="#i-moon"/></svg>
+          </button>
+          <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
         </div>
-        <div class="home-img">
-            <div class="image">
-                <img src="Images/profile_photo4.jpg" alt="meaw">
-            </div>
+      </nav>
+    </div>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow"><span class="dot"></span>Open to internships &amp; opportunities</span>
+          <h1>Hi, I’m <span class="accent">Hazera Akter Ritu</span></h1>
+          <p class="typing-line">I’m a <span class="typing" id="typing">Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="lead">Software Engineering student at SUST. I build full-stack web apps, do machine learning research, and compete in ICPC-style programming contests.</p>
+
+          <div class="btns">
+            <a class="btn primary" href="assets/Hazera_Akter_Ritu_Resume.pdf" download>
+              <svg><use href="#i-dl"/></svg>Download CV
+            </a>
+            <a class="btn" href="#projects">View projects</a>
+          </div>
+
+          <div class="socials">
+            <a href="https://github.com/Hazerakteritu" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#i-gh"/></svg></a>
+            <a href="https://www.linkedin.com/in/hazera-akter-ritu-4914bb2a6" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#i-in"/></svg></a>
+            <a href="https://codeforces.com/profile/twilight_" target="_blank" rel="noopener" aria-label="Codeforces" title="Codeforces"><svg><use href="#i-code"/></svg></a>
+            <a href="mailto:hazerakteritu@gmail.com" aria-label="Email" title="Email"><svg><use href="#i-mail"/></svg></a>
+          </div>
         </div>
+
+        <div class="hero-photo">
+          <div class="photo-ring">
+            <img src="assets/img/profile.jpg" alt="Portrait of Hazera Akter Ritu" width="320" height="320">
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat reveal"><b data-count="3.81" data-decimals="2">3.81</b><small>CGPA / 4.00 at SUST</small></div>
+          <div class="stat reveal"><b data-count="1200" data-suffix="+">1200+</b><small>Problems solved</small></div>
+          <div class="stat reveal"><b data-count="1292">1292</b><small>Codeforces max rating (Pupil)</small></div>
+          <div class="stat reveal"><b>Q1</b><small>Journal paper in revision</small></div>
+        </div>
+      </div>
     </section>
 
-    <section class="about" id="about">
-        <div class="about-container">
-            <div class="about-left">
-                <h1 class="sub-title">About Me</h1>
-                <p class="about-text">
-                    I am currently pursuing my undergraduate degree in Software Engineering at SUST, and I am passionate about problem-solving, competitive programming and exploring new things.
-                    <span id="about-more" class="about-more-text">
-                        <br><br>In recent times, I have been focusing on enhancing my competitive programming and problem-solving skills 
-                        <br><br>but Recently, I’ve been enjoying building websites and small projects using HTML, CSS, and JavaScript.
-                        I like experimenting with different designs and adding interactive features to make them more attractive and easy to use. <br>
-                        I am always eager to learn, adapt, and take on new challenges that push my technical and creative boundaries.
-                    </span>
-                </p>
-                <button id="about-button" class="btn about-btn">Read more</button>
-            </div>
-
-            <div class="about-right">
-                <h2 class="about-sub-heading">Qualification</h2>
-                <div class="qualification-summary">
-                    <div class="qualification-entry">
-                        <h3>Software Engineer (B.Sc.)</h3>
-                        <p>Shahjalal University of Science and Technology </p>
-                        <span class="qualification-calendar"><i class='bx bx-calendar'></i> 2023 - present</span>
-                    </div>
-                    <div class="qualification-entry">
-                        <h3>HSC</h3>
-                        <p>birshreshtha noor mohammad public college, Dhaka (GPA - 5.00)</p>
-                        <span class="qualification-calendar"><i class='bx bx-calendar'></i> 2019 - 2021</span>
-                    </div>
-                    <div class="qualification-entry">
-                        <h3>SSC</h3>
-                        <p>Moniza Rahman Girls' School & College, Dhaka (GPA - 5.00)</p>
-                        <span class="qualification-calendar"><i class='bx bx-calendar'></i> 2009 - 2019</span>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">01</span>
+          <h2>About me</h2>
+          <p class="sub">Strong foundations, shipped projects, and research.</p>
         </div>
+
+        <div class="about-grid">
+          <div class="card reveal">
+            <h3>Who I am</h3>
+            <p>I’m a B.Sc. Software Engineering student at Shahjalal University of Science and Technology (SUST) in Sylhet, with a solid grounding in data structures, algorithms, OOP, and design patterns.</p>
+            <p>I enjoy turning ideas into working products, from role-based web platforms to explainable AI models. Competitive programming keeps my problem-solving sharp, and I’m always eager to take on challenges that push me technically and creatively.</p>
+          </div>
+          <div class="card reveal">
+            <h3>What I focus on</h3>
+            <ul class="focus">
+              <li><b>Full-stack development</b><span>React, Node.js, Express, MySQL, Docker</span></li>
+              <li><b>Machine learning research</b><span>ML/DL pipelines, explainable AI with SHAP</span></li>
+              <li><b>Competitive programming</b><span>ICPC Asia Dhaka Regionalist, Codeforces Pupil</span></li>
+              <li><b>Mobile &amp; desktop</b><span>Android (Java, Firebase), Java GUI games</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="skills-section" id="skills">
-        <div class="container">
-            <h1 class="sub-title">Skills</h1>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <h3>Frontend Development</h3>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>App Development</h3>
-                    <ul>
-                        <li>Android Studio</li>
-                        <li>Java</li>
-                        <li>Kotlin</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Backend Development</h3>
-                    <ul>
-                        <li>Firebase</li>
-                        <li>MySQL</li>
-                        <li>PHP</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Languages</h3>
-                    <ul>
-                        <li>C</li>
-                        <li>C++</li>
-                        <li>Java</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Graphics & UI/UX Design</h3>
-                    <ul>
-                        <li>Canva</li>
-                        <li>Adobe Photoshop</li>
-                        <li>Adobe Illustrator</li>
-                    </ul>
-                </div>
-            </div>
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">02</span>
+          <h2>Education</h2>
+          <p class="sub">Where I’ve studied.</p>
         </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="when">2023 – Present</span>
+            <h3>B.Sc. in Software Engineering</h3>
+            <p class="where">Shahjalal University of Science and Technology (SUST), Sylhet</p>
+            <p class="grade">CGPA 3.81 / 4.00 · up to 6th semester</p>
+          </li>
+          <li class="reveal">
+            <span class="when">2021</span>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="where">Birshreshtha Noor Mohammad Public College, Dhaka</p>
+            <p class="grade">GPA 5.00 / 5.00</p>
+          </li>
+          <li class="reveal">
+            <span class="when">2019</span>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p class="where">Moniza Rahman Girls’ School &amp; College, Dhaka</p>
+            <p class="grade">GPA 5.00 / 5.00</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section class="Projects" id="projects">
-        <div class="container">
-            <h1 class="sub-title">My Projects</h1>
-            <div class="projects-list">
-                <div class="project-box" data-project="Portfolio">
-                    <h2>Portfolio</h2>
-                    <p>Personal Responsive Portfolio using Html, CSS, and JavaScript</p>
-                    
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                             
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>Smooth scrolling navigation</li>
-                            <li>Interactive typing animation</li>
-                            <li>Uses key Js concept DOM, function, event Handling</li>
-                            <li>Responsive design for all screen sizes</li>
-                        </ul>
-                        
-                        <h4>Technologies Used</h4>
-                        <ul class="features-list">
-                            <li>Language : html and css</li>
-                            <li>Framework :  Js</li>
-                            <li>Environment : Vs Code </li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="#" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="project-box" data-project="SUST Cafeteria Management System">
-                    <h2>SUST Cafeteria Management System</h2>
-                    <p>Cafeteria Management System made for SUST. 
-                        It helps manage stock items, food items, take orders, and handle billing easily.</p>
-                    
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>Inventory management to monitor stock levels</li>
-                            <li>Manage food menu items with easy addition, modification, and deletion</li>
-                            <li>Order, Sales management</li>
-                            <li>Staff management</li>
-                        </ul>
-                        
-                        <h4>Technologies Used</h4>
-                        <ul class ="features-list">
-                            <li>Language : Java, PHP</li>
-                            <li>Database: MySQL</li>
-                            <li>Environment: XAMPP </li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="https://github.com/Hazerakteritu/Calculator_Java" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-box" data-project="FoodExpress">
-                    <h2>FoodExpress</h2>
-                    <p>It's a basic food-order app. Customer enters, Signs up/in, See restaurant list,Choose food that he/she wish to have, Orders it through payment.</p>
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                        
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>User registration and authentication</li>
-                            <li>Email verification during user registration for security</li>
-                            <li>Restaurant and menu browsing</li>
-                            <li>Shopping cart functionality</li>
-                            <li>Google Maps integration</li>
-                            <li>Secure payment gateway</li>
-                            <li>Order tracking</li>
-                        </ul>
-                        
-                        <h4>Technologies Used</h4>
-                        <ul class ="features-list">
-                            <li>Language : Java, Kotlin</li>
-                            <li>Google Maps API</li>
-                            <li>Firebase</li>
-                            <li>Environment: Android Studio IDE</li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="https://github.com/Hazerakteritu/SWE-250-Project" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-box" data-project="AirwayShooter ">
-                    <h2>AirwayShooter </h2>
-                    <p>AirwayShooter is an engaging desktop game developed using JavaFX, where players control a spaceship to defend against incoming asteroids.</p>
-                    
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>Smooth Animations.</li>
-                            <li>Real-Time Collision Detectio</li>
-                            <li>Dynamic Scoring System.</li>
-                            <li>Allows players to navigate and shoot using intuitive keyboard inputs.</li>
-                        </ul>
-                        
-                        <h4>Technologies Used</h4>
-                        <ul class ="features-list">
-                            <li>Language : Java</li>
-                            <li>Framework: JavaFX</li>
-                            <li>Development Environment: IntelliJ IDEA </li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="https://github.com/Hazerakteritu/SWE224_AirwayShooter" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-box" data-project="Calculator">
-                    <h2>Calculator Application - Java Swing</h2>
-                    <p>Calculator_Java is a calculator application developed using Java Swing, designed to perform basic mathematical operations. </p>                    
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>Basic Arithmetic Operations: Supports addition, subtraction, multiplication, and division.</li>
-                            <li>Utilizes Java Swing components for a responsive and intuitive user experience.</li>
-                            <li>Modular Design: Implements OOP principles with clear separation of concerns.</li>
-                        </ul>
-                        
-                        <h4>Technologies Used</h4>
-                        <ul class ="features-list">
-                            <li>Language : Java</li>
-                            <li>GUI Framework: Java Swing</li>
-                            <li>Development Environment: IntelliJ IDEA </li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="https://github.com/Hazerakteritu/Calculator_Java" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-box" data-project="Snake Game">
-                    <h2>Snake Game</h2>
-                    <p>A classic Snake game developed in C++ using the SDL2 library to provide smooth graphics and responsive controls.</p>
-                    
-                    <button class="load-more-btn">Load More</button>
-                    
-                    <div class="project-details">
-                    
-                        <h4>Key Features</h4>
-                        <ul class="features-list">
-                            <li>Smooth graphical rendering with SDL2</li>
-                            <li>Real-time snake movement and growth mechanics</li>
-                            <li>Bonus food appears after consuming 5 regular foods, adding 10 points</li>
-                            <li>Collision detection with boundaries, Obstacle, and self</li>
-                            <li>Score display and game-over screen</li>
-                        </ul>
-                        
-                    
-                        <h4>Technologies Used</h4>
-                        <ul class ="features-list">
-                            <li>Language : C++, STL</li>
-                            <li>Framework : SDL2 Library</li>
-                            <li>Environment : Vs Code </li>
-                        </ul>
-                        
-                        <div class="project-links">
-                            <a href="https://github.com/Hazerakteritu/Sdl-Project" class="project-link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">03</span>
+          <h2>Projects</h2>
+          <p class="sub">Selected work across full-stack, research, mobile, and games.</p>
         </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="web" type="button">Web</button>
+          <button class="chip" data-filter="ml" type="button">Research &amp; ML</button>
+          <button class="chip" data-filter="mobile" type="button">Mobile</button>
+          <button class="chip" data-filter="game" type="button">Games &amp; Desktop</button>
+        </div>
+
+        <div class="grid projects" id="projectGrid">
+
+          <!-- Featured research -->
+          <article class="card project featured reveal" data-cat="ml">
+            <span class="badge">Research · In revision at Heliyon (Elsevier, IF 3.6, Q1)</span>
+            <div class="trow">
+              <h3>Explainable Machine Learning Framework</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/explainable-ml-social_media-academic_performance" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <p>A leakage-free ML/DL and Explainable AI framework that studies how social media affects academic performance. It is validated on four independent datasets from different countries and uses SHAP to explain its predictions.</p>
+            <div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>XAI</span><span>SHAP</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="web">
+            <div class="trow">
+              <h3>SUST Cafeteria</h3>
+              <div class="links">
+                <a class="ghl live" href="https://sust-cafeteria.vercel.app" target="_blank" rel="noopener"><svg><use href="#i-ext"/></svg>Live</a>
+                <a class="ghl" href="https://github.com/Hazerakteritu/SustCafeteria" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+              </div>
+            </div>
+            <ul>
+              <li>Full-stack cafeteria management: menu, inventory, staff, attendance, and orders.</li>
+              <li>JWT role-based access (Admin/Staff); secure REST APIs with bcrypt, documented in Swagger UI.</li>
+              <li>Dockerized with Nginx; frontend on Vercel, backend on Render, TiDB Cloud database.</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>Docker</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="web">
+            <div class="trow">
+              <h3>Smart Waste Management System</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/Web_Project_330" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>Connects citizens, waste workers, and administrators for collection and recycling.</li>
+              <li>Collection requests, image/file uploads, tracking, task assignment, and a recycling module.</li>
+              <li>Role-based dashboards, JWT auth, OTP email verification, rewards, ratings, and notifications.</li>
+            </ul>
+            <div class="tags"><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>MySQL</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="ml">
+            <div class="trow">
+              <h3>Bangla Handwritten Character Recognition</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/bangla-handwritten-character-recognition" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>PyTorch re-implementation of an attention-based CNN (residual blocks + ECA) on BanglaLekha-Isolated (84 classes).</li>
+              <li>Morphological preprocessing for look-alike characters; an improved schedule reached <b>94.2% test accuracy</b>.</li>
+            </ul>
+            <div class="tags"><span>PyTorch</span><span>CNN</span><span>Computer Vision</span><span>Colab</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="ml">
+            <span class="badge soft">In progress</span>
+            <div class="trow">
+              <h3>Bengali CAPTCHA Security Evaluation</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/Bangla_CAPTCHA" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>Tests how well trained recognition models (CRNN + CTC and successors) can solve published Bengali CAPTCHA schemes.</li>
+              <li>Reproducible pipeline with configs, dataset inspection, and unit tests (pytest).</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>Deep Learning</span><span>OCR</span><span>Security</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="mobile">
+            <div class="trow">
+              <h3>FoodExpress</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/SWE-250-Project" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>Android food delivery app with restaurant browsing, category filters, and cart management.</li>
+              <li>Firebase Authentication and Firestore, plus Google Maps for location features.</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>Android Studio</span><span>Firebase</span><span>Google Maps</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="game">
+            <div class="trow">
+              <h3>Airway Shooter</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/SWE224_AirwayShooter" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>Java 2D shooting game with player and enemy aircraft, shooting mechanics, and collision detection.</li>
+              <li>Built on core OOP principles for a maintainable game engine.</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>OOP</span><span>Java GUI</span></div>
+          </article>
+
+          <article class="card project reveal" data-cat="game">
+            <div class="trow">
+              <h3>Snake Game</h3>
+              <a class="ghl" href="https://github.com/Hazerakteritu/Project_150_2021831016" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            </div>
+            <ul>
+              <li>Snake game in C++ with SDL2: real-time movement, obstacles, and collision detection.</li>
+              <li>Bonus food after every 5 regular foods, live score display, and a game-over screen.</li>
+            </ul>
+            <div class="tags"><span>C++</span><span>SDL2</span><span>STL</span></div>
+          </article>
+
+          <article class="card project more reveal" data-cat="all">
+            <h3>More on GitHub</h3>
+            <p>Smaller projects and coursework built while learning core concepts.</p>
+            <div class="links">
+              <a class="ghl" href="https://github.com/Hazerakteritu/Calculator_Java" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>Java Swing Calculator</a>
+              <a class="ghl" href="https://github.com/Hazerakteritu/PROFILE-BASED-TASK-MANAGER-CRUD-APP" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>Task Manager CRUD</a>
+              <a class="ghl" href="https://github.com/Hazerakteritu/Hadoop_Practice" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>Hadoop MapReduce</a>
+              <a class="ghl" href="https://github.com/Hazerakteritu/BasicJava" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>Core Java Practice</a>
+              <a class="ghl" href="https://github.com/Hazerakteritu?tab=repositories" target="_blank" rel="noopener"><svg><use href="#i-ext"/></svg>All repositories</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="experience" id="experience">
-        <div class="container">
-            <h1 class="sub-title">Experience</h1>
-            <div class="experience-list">
-                        
-                <!-- <div class="achievements-box">
-                    <i class='bx bxs-graduation'></i>
-                    <h2>7th National Girls' Programming Contest</h2>
-                    <p>Participated in 7th National Girls' Programming Contest NGPC(2024)
-                         hosted by Daffodil International University, Powered By BDosn, ICT Bangladesh.</p>
-                    <a href="#">Learn more</a>
-                </div> -->
-                <div class="experience-box">
-                    <i class='bx bxs-graduation'></i>
-                    <h2>UU IUPC</h2>
-                    <p>Participated in Uttara University Inter-University Programming Contest 2025. 
-                        This experience helped me improve my competitive programming skills and team collaboration.</p>
-                </div>
-
-                <div class="experience-box">
-                    <i class='bx bxs-graduation'></i>
-                    <h2>IUJPC: Sylhet Division LU</h2>
-                    <p>Participated in the Inter-University Junior Programming Contest (IUJPC) representing Sylhet Division 2025 hosted by Leading University (LU).</p>
-                </div>
-
-                <div class="experience-box">
-                    <i class='bx bxs-graduation'></i>
-                    <h2>500+ Problem solved</h2>
-                    <p>Solved more than 500 problems in different platforms like Codeforces,
-                        CodeChef, UVa, Vjudge and AtCoder. 
-                    </p>
-
-                </div>
-            </div>
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">04</span>
+          <h2>Skills</h2>
+          <p class="sub">Tools I work with day to day.</p>
         </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <h3>Languages</h3>
+            <div class="pills"><span>Java</span><span>Python</span><span>JavaScript</span><span>C</span><span>C++</span><span>SQL</span></div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>Frameworks &amp; Libraries</h3>
+            <div class="pills"><span>React</span><span>Node.js</span><span>Express.js</span><span>Next.js</span><span>JUnit</span><span>Selenium</span></div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>ML &amp; Data</h3>
+            <div class="pills"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>TensorFlow</span><span>Keras</span><span>PyTorch</span></div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="pills"><span>MySQL</span><span>Git/GitHub</span><span>Docker</span><span>Hadoop</span><span>Postman</span><span>Jupyter</span><span>Kaggle</span></div>
+          </div>
+          <div class="card skill-card wide reveal">
+            <h3>Core Concepts</h3>
+            <div class="pills"><span>OOP</span><span>Design Patterns</span><span>Data Structures &amp; Algorithms</span><span>Machine Learning</span><span>Deep Learning</span><span>Explainable AI</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                  <h1 class="sub-title">Contact Me</h1>
-                   <p><i class='bx bxs-send'></i>Hazerakteritu@gmail.com</p>
-                   <p><i class='bx bxs-phone-call'></i>01620129225</p>
-                  <div class="social-icons">
-                    <a href="#"><i class='bx bxl-facebook'></i></a>
-                    <a href="#"><i class='bx bxl-instagram' ></i></a>
-                    <a href="#"><i class='bx bxl-linkedin' ></i></a>
-                  </div>
-                </div>
-            </div>
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">05</span>
+          <h2>Competitive programming &amp; achievements</h2>
+          <p class="sub">Contests, rankings, and hackathons.</p>
         </div>
+
+        <div class="grid achievements">
+          <div class="card ach highlight reveal">
+            <span class="ach-icon">🏆</span>
+            <div>
+              <h3>Champion Female Team</h3>
+              <p>DUET Inter-University Programming Contest (IUPC) 2026.</p>
+            </div>
+          </div>
+          <div class="card ach reveal">
+            <span class="ach-icon">🌏</span>
+            <div>
+              <h3>ICPC Asia Dhaka Regionalist</h3>
+              <p>Qualified for the ICPC Asia Dhaka Regional, 2025.</p>
+            </div>
+          </div>
+          <div class="card ach reveal">
+            <span class="ach-icon">📈</span>
+            <div>
+              <h3>Codeforces Pupil · max 1292</h3>
+              <p>1200+ problems solved across Codeforces, VJudge, CodeChef, UVA, LeetCode, AtCoder, and CSES.</p>
+              <div class="links">
+                <a class="ghl" href="https://codeforces.com/profile/twilight_" target="_blank" rel="noopener"><svg><use href="#i-ext"/></svg>Codeforces · twilight_</a>
+                <a class="ghl" href="https://vjudge.net/user/Hazera_Ritu" target="_blank" rel="noopener"><svg><use href="#i-ext"/></svg>VJudge · Hazera_Ritu</a>
+              </div>
+            </div>
+          </div>
+          <div class="card ach reveal">
+            <span class="ach-icon">💡</span>
+            <div>
+              <h3>Hackathons</h3>
+              <p>SUST CSE Carnival 2026 Hackathon and DUET AI Hackathon 2026 (Preliminary Round).</p>
+            </div>
+          </div>
+          <div class="card ach reveal">
+            <span class="ach-icon">🧑‍💻</span>
+            <div>
+              <h3>Inter-University Contests</h3>
+              <p>Multiple IUPCs, including SUST, UU, MU, and DUET, plus the IUJPC Sylhet Division 2025 (Leading University).</p>
+            </div>
+          </div>
+          <div class="card ach reveal">
+            <span class="ach-icon">👩‍💻</span>
+            <div>
+              <h3>National Girls’ Programming Contest</h3>
+              <p>Participated in the 7th NGPC 2024, hosted by Daffodil International University.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <script src="main.js"></script>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <h2>Let’s work together</h2>
+          <p class="lead">I’m looking for internships and collaborations in software engineering and applied machine learning. Reach out any time.</p>
+          <div class="btns center">
+            <a class="btn primary" href="mailto:hazerakteritu@gmail.com"><svg><use href="#i-mail"/></svg>hazerakteritu@gmail.com</a>
+            <button class="btn" type="button" id="copyEmail" data-email="hazerakteritu@gmail.com">Copy email</button>
+          </div>
+          <div class="btns center small">
+            <a class="btn" href="https://github.com/Hazerakteritu" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/hazera-akter-ritu-4914bb2a6" target="_blank" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
+            <a class="btn" href="https://codeforces.com/profile/twilight_" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Codeforces</a>
+            <a class="btn" href="https://vjudge.net/user/Hazera_Ritu" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>VJudge</a>
+          </div>
+          <p class="meta">Dhaka, Bangladesh · <a href="tel:+8801620129225">+880 1620 129225</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span id="year">2026</span> Hazera Akter Ritu · Built with HTML, CSS &amp; JavaScript</div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
